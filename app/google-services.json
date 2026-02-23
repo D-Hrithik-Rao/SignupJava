@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1021334691336",
+    "project_id": "signupjava-998e4",
+    "storage_bucket": "signupjava-998e4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1021334691336:android:bb8db4ac2625a18a793bbd",
+        "android_client_info": {
+          "package_name": "com.example.signupjava"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_S6EIJdPqo0YpimR4uk4BrV6MO81hnKs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
